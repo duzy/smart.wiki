@@ -1,1 +1,1 @@
-Welcome to the smart wiki!
+http://git.io/smart
